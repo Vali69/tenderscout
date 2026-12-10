@@ -1,0 +1,3 @@
+{
+  "functions": { "api/tenders.js": { "maxDuration": 30 } }
+}
